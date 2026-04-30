@@ -260,3 +260,12 @@ Patterns for non-built-in scalar types:
 
 See `tests/antelope_shapes_tests.cpp` for working examples of every
 supported shape.
+
+For an end-to-end port of one of Spring's actual native chainbase
+tables — the controller's `block_summary_object` workload (genesis
+TaPoS ring + per-block updates) — see
+`tests/spring_native_port_tests.cpp`. That test documents the full
+chainbase → psitri-multiindex API mapping (`db.create<T>` →
+`tbl.insert`, `db.get<T, Tag>` → `tbl.get` / `tbl.find<Tag>`,
+`db.modify` → `tbl.modify`, undo session → `tx.sub_transaction()`)
+on real controller-side code rather than synthetic shapes.

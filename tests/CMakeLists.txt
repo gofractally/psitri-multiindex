@@ -16,7 +16,8 @@ add_executable(psitri_multiindex_tests
    table_subtx_tests.cpp
    table_header_tests.cpp
    table_schema_tests.cpp
-   antelope_shapes_tests.cpp)
+   antelope_shapes_tests.cpp
+   spring_native_port_tests.cpp)
 target_link_libraries(psitri_multiindex_tests
    PRIVATE
       psitri_multiindex
